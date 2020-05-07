@@ -77,6 +77,8 @@ General Job Stories dating-app:
 * Lexa
 ![happn](https://github.com/mikehov/Dating-app/blob/master/img/lexa.png)
 ![happn](https://github.com/mikehov/Dating-app/blob/master/img/lexa-stijl.png)
+![lexa](images/lexa.png "Lexa mobile-screens")
+
 
     
 
