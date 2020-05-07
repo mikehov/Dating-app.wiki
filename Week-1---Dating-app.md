@@ -1,0 +1,85 @@
+## Dating-app onderzoek
+_Mike Hovenier | Tech-4_
+
+### Concept information
+
+#### Dating Features
+- **Liking:** Liking random strangers that might fit your searching filter (by swiping or tapping).
+- **Superliking:** Superliking a random stranger so they get a notification and feel extra special.
+- **Undo**: If you disliked/liked someone but changed your mind and want to undo it. 
+- **Someone likes you**: Some random stranger liked you, you can only see a blurry picture of that person till you liked him/her back.
+- **You have a match**: You and the stranger have liked eachother, you have a match and can start to chat now.
+- **Visitor notification**: People have visited your profile, you get a notification. 
+- **Searching filter:** Searching what kind of type you are looking for with the filter function.
+- **Chat:** A chat where you can chat with your matches or random strangers.
+- **Nearby strangers:** See if people are nearby your current location. 
+- **Your popularity indicator:** A indicator that indicates your current succes.
+- **Your profile:** Editting your profile to your liking (adding photo's, video's, status, your bio).
+- **Personal data:** Your personal data: location, photo's, video's, age, gender. 
+- **Social-media connection:** Connecting with Instagram, Facebook, to use certaint information. 
+
+#### Strangers to connection
+1. Find each other.
+2. Get to know each other.
+3. Building a connection.
+4. Meet each other in real life.
+5. Have a good time together. 
+
+#### What kind of dating apps or sites are there (benchmark)
+- **Tinder:** Find love by swiping pictures and chatting to meet each other. 
+Its quick, easy to learn and free, casual dating.
+- **Badoo:** Find love by swiping pictures and chatting to meet each other. 
+Its quick, easy to learn and free, casual dating.
+- **Hot or Not:** Find love by swiping pictures and chatting to meet each other. 
+Really about your photo appearance, hot or not?
+- **Happn:** Chat with the people you have walked by in a lovely way. 
+Meeting people you walked by that can be the perfect one. 
+- **Pepper:** Find love by swiping pictures and chatting to meet each other.
+Collage of photo's not only the person, but also their interests.
+- **Lexa:** Find love by swiping pictures and chatting to meet each other.
+Really focussing on the "perfect one".
+
+#### Job Stories
+The Job stories are based on the features I want to dive in (so not the whole dating-app):
+- As a user, I want to talk to the people I'm in match with, so we can get to know each other. 
+- As a user, I want to know if someone text me, so I can reply. 
+- As a user, I want to know if I have a match, so I can see with who I match. 
+- As a user, I want to see if someone visited me, so I can see who might is interested. 
+- As a user, I want to see my current chats with off matches, so I can talk with them.
+
+General Job Stories dating-app:
+- As a user, I want to find people, so I can get to know them.
+- As a user, I want to adjust my profile, so I can change it to my liking.
+- As a user, I want to connect my social-media, so they have more information.
+- As a user, I want to only find people that life nearby, so I can get to know them easier.
+
+#### Research through existing dating-apps
+* Tinder
+![tinder](https://github.com/mikehov/Dating-app/blob/master/img/tinder.png)
+![tinder](https://github.com/mikehov/Dating-app/blob/master/img/tinder-stijl.png)
+
+* Badoo
+![badoo](https://github.com/mikehov/Dating-app/blob/master/img/badoo.png)
+![badoo](https://github.com/mikehov/Dating-app/blob/master/img/badoo-stijl.png)
+
+* Hot or not
+![hotornot](https://github.com/mikehov/Dating-app/blob/master/img/hotornot.png)
+![hotornot](https://github.com/mikehov/Dating-app/blob/master/img/hotornot-stijl.png)
+
+* Happn
+![happn](https://github.com/mikehov/Dating-app/blob/master/img/happn.png)
+![happn](https://github.com/mikehov/Dating-app/blob/master/img/happn-stijl.png)
+
+* Pepper
+![pepper](https://github.com/mikehov/Dating-app/blob/master/img/pepper.png)
+![pepper](https://github.com/mikehov/Dating-app/blob/master/img/pepper-stijl.png)
+
+* Lexa
+![happn](https://github.com/mikehov/Dating-app/blob/master/img/lexa.png)
+![happn](https://github.com/mikehov/Dating-app/blob/master/img/lexa-stijl.png)
+
+    
+
+
+
+
