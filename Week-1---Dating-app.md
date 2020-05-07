@@ -76,7 +76,7 @@ General Job Stories dating-app:
 
 * Lexa
 ![lexa](images/lexa.png "Lexa mobile-screens")
-![lexa](images/lexa.png "Lexa style guide")
+![lexa](images/lexa-stijl.png "Lexa style guide")
 
 
 
