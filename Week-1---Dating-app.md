@@ -55,29 +55,29 @@ General Job Stories dating-app:
 
 #### Research through existing dating-apps
 * Tinder
-![tinder](https://github.com/mikehov/Dating-app/blob/master/img/tinder.png)
-![tinder](https://github.com/mikehov/Dating-app/blob/master/img/tinder-stijl.png)
+![tinder](images/tinder.png "Tinder mobile-screens")
+![tinder](images/tinder-stijl.png "Tinder style guide")
 
 * Badoo
-![badoo](https://github.com/mikehov/Dating-app/blob/master/img/badoo.png)
-![badoo](https://github.com/mikehov/Dating-app/blob/master/img/badoo-stijl.png)
+![badoo](images/badoo.png "Badoo mobile-screens")
+![badoo](images/badoo-stijl.png "Badoo style guide")
 
 * Hot or not
-![hotornot](https://github.com/mikehov/Dating-app/blob/master/img/hotornot.png)
-![hotornot](https://github.com/mikehov/Dating-app/blob/master/img/hotornot-stijl.png)
+![hotornot](images/hotornot.png "Hot or not mobile-screens")
+![hotornot](images/hotornot-stijl.png "Hot or not style guide")
 
 * Happn
-![happn](https://github.com/mikehov/Dating-app/blob/master/img/happn.png)
-![happn](https://github.com/mikehov/Dating-app/blob/master/img/happn-stijl.png)
+![happn](images/happn.png "happn mobile-screens")
+![happn](images/happn-stijl.png "happn style guide")
 
 * Pepper
-![pepper](https://github.com/mikehov/Dating-app/blob/master/img/pepper.png)
-![pepper](https://github.com/mikehov/Dating-app/blob/master/img/pepper-stijl.png)
+![pepper](images/pepper.png "Pepper mobile-screens")
+![pepper](images/pepper-stijl.png "Pepper style guide")
 
 * Lexa
-![happn](https://github.com/mikehov/Dating-app/blob/master/img/lexa.png)
-![happn](https://github.com/mikehov/Dating-app/blob/master/img/lexa-stijl.png)
 ![lexa](images/lexa.png "Lexa mobile-screens")
+![lexa](images/lexa.png "Lexa style guide")
+
 
 
     
