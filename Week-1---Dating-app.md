@@ -78,8 +78,6 @@ General Job Stories dating-app:
 ![lexa](images/lexa.png "Lexa mobile-screens")
 ![lexa](images/lexa-stijl.png "Lexa style guide")
 
-d
-
 
 
 
