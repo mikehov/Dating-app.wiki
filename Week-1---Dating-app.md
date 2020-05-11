@@ -1,8 +1,6 @@
 ## Dating-app onderzoek
 _Mike Hovenier | Tech-4_
 
-### Concept information
-
 #### Dating Features
 - **Liking:** Liking random strangers that might fit your searching filter (by swiping or tapping).
 - **Superliking:** Superliking a random stranger so they get a notification and feel extra special.
@@ -41,17 +39,13 @@ Really focussing on the "perfect one".
 
 #### Job Stories
 The Job stories are based on the features I want to dive in (so not the whole dating-app):
-When I'm walking arround outside on the streets, I want to be able to chat with my matches, so I can talk with them, have a nice time and get to know eachother.  
-
-When I'm walking arround on the streets outside on a sunny day, I want to be able to chat with the people I'm in match with, so we can have a nice talk and really get to know eachother.
-
-When I'm chilling in my room listening to my music, I want be notified that I have a match with somemone or someone likes me, so I can see who it is and maybe get to know them. 
-
-
+My Job story is:
+_When I'm chilling in my room listening to my music, I want be notified that I have a match with somemone or someone likes me, so I can see who it is and maybe get to know them._
 
 When, I want to, So I can
-Situatie, Motivatie, Expected Outcome
+Situation, Motivation, Expected Outcome
 
+Old Job stories:
 - As a user, I want to talk to the people I'm in match with, so we can get to know each other. 
 - As a user, I want to know if someone text me, so I can reply. 
 - As a user, I want to know if I have a match, so I can see with who I match. 
@@ -63,6 +57,8 @@ General Job Stories dating-app:
 - As a user, I want to adjust my profile, so I can change it to my liking.
 - As a user, I want to connect my social-media, so they have more information.
 - As a user, I want to only find people that life nearby, so I can get to know them easier.
+
+When I'm walking arround on the streets outside on a sunny day, I want to be able to chat with the people I'm in match with, so we can have a nice talk and really get to know eachother.
 
 #### Research through existing dating-apps
 * Tinder
@@ -88,6 +84,19 @@ General Job Stories dating-app:
 * Lexa
 ![lexa](images/lexa.png "Lexa mobile-screens")
 ![lexa](images/lexa-stijl.png "Lexa style guide")
+
+#### Source
+Tinder | Match. Chat. Date. (n.d.). Retrieved May 11, 2020, from https://tinder.com/?lang=nl
+
+Ontmoet Nieuwe Mensen op Badoo, Maak Vrienden, Chat en Flirt. (n.d.). Retrieved May 11, 2020, from https://badoo.com/nl/
+
+Hot or Not - Ontmoet nieuwe mensen. (n.d.). Retrieved May 11, 2020, from https://www.hotornot.nl/
+
+Vind de mensen terug die je tegenkomt. (n.d.). Retrieved May 11, 2020, from https://www.happn.com/nl/
+
+Datingsite Pepper: vind jouw liefde online met dé dating site! (n.d.). Retrieved May 11, 2020, from https://www.pepper.nl/
+
+Datingsite | Schrijf je gratis in en bekijk profielen van singles op Lexa. (n.d.). Retrieved May 11, 2020, from https://www.lexa.nl/
 
 
 
