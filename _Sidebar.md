@@ -2,7 +2,7 @@
 
 ## Front-end
 #### Week 2
-[Research Progessive Enhancement](https://github.com/mikehov/Dating-app/wiki/Progressive-Enhancement)
+[Research Progressive Enhancement](https://github.com/mikehov/Dating-app/wiki/Progressive-Enhancement)
 
 #### Week 3
 
