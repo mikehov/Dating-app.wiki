@@ -1,4 +1,4 @@
-## Dating-app onderzoek
+## Progressive Enhancement Research
 _Mike Hovenier | Tech-4_
 
 ## Progressive Enhancement

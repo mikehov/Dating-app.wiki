@@ -1,9 +1,9 @@
-## Dating-app onderzoek
+## Dating-app Research
 _Mike Hovenier | Tech-4_
 
 #### Dating Features
 - **Liking:** Liking random strangers that might fit your searching filter (by swiping or tapping).
-- **Superliking:** Superliking a random stranger so they get a notification and feel extra special.
+- **Superliking:** Superliking a random stranger so/Users/Mikehov/Documents/School/Hva they get a notification and feel extra special.
 - **Undo**: If you disliked/liked someone but changed your mind and want to undo it. 
 - **Someone likes you**: Some random stranger liked you, you can only see a blurry picture of that person till you liked him/her back.
 - **You have a match**: You and the stranger have liked eachother, you have a match and can start to chat now.

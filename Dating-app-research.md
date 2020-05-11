@@ -1,4 +1,4 @@
-## Dating-app onderzoek
+## Dating-app Research
 _Mike Hovenier | Tech-4_
 
 #### Dating Features
