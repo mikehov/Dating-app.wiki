@@ -10,6 +10,8 @@ First I made a little sketch how I wanted it to look like. After that I made my 
 ![Swipe prototype](images/prototype-swipe.png "Swipe prototype of the dating-app")
 ![Match prototype](images/prototype-match.png "Match prototype of the dating-app")
 
+https://mikehov.github.io/Dating-app/
+
 #### Source
 Tinder | Match. Chat. Date. (n.d.). Retrieved May 11, 2020, from https://tinder.com/?lang=nl
 
