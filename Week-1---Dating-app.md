@@ -41,6 +41,17 @@ Really focussing on the "perfect one".
 
 #### Job Stories
 The Job stories are based on the features I want to dive in (so not the whole dating-app):
+When I'm walking arround outside on the streets, I want to be able to chat with my matches, so I can talk with them, have a nice time and get to know eachother.  
+
+When I'm walking arround on the streets outside on a sunny day, I want to be able to chat with the people I'm in match with, so we can have a nice talk and really get to know eachother.
+
+When I'm chilling in my room listening to my music, I want be notified that I have a match with somemone or someone likes me, so I can see who it is and maybe get to know them. 
+
+
+
+When, I want to, So I can
+Situatie, Motivatie, Expected Outcome
+
 - As a user, I want to talk to the people I'm in match with, so we can get to know each other. 
 - As a user, I want to know if someone text me, so I can reply. 
 - As a user, I want to know if I have a match, so I can see with who I match. 
