@@ -13,11 +13,12 @@
 ## Project-tech
 
 #### Week 1
-[Static website](https://github.com/mikehov/Dating-app/tree/master/docs)\
 [Job Story](https://github.com/mikehov/Dating-app/wiki/Job-Story)\
 [Benchmark creation](https://github.com/mikehov/Dating-app/wiki/Dating-app-research)\
 [Styleguide](https://github.com/mikehov/Dating-app/wiki/Styleguide)
 
 #### Week 2
+
+[Static website](https://github.com/mikehov/Dating-app/tree/master/docs)\
 
 ## Bootcamp
