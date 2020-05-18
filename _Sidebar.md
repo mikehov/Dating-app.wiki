@@ -19,6 +19,8 @@
 
 #### Week 2
 
-[Static website](https://github.com/mikehov/Dating-app/tree/master/docs)
+[Static website](https://github.com/mikehov/Dating-app/tree/master/docs)\
+[Wireframes and Wireflow](https://github.com/mikehov/Dating-app/wiki/Wireframes)
+[Wireframes and Wireflow](https://github.com/mikehov/Dating-app/wiki/Wireflow)
 
 ## Bootcamp
