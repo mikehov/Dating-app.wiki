@@ -24,3 +24,9 @@
 [Wireflow](https://github.com/mikehov/Dating-app/wiki/Wireflow)
 
 ## Bootcamp
+
+## Personal Summary's
+[Chapter 13](https://github.com/mikehov/Dating-app/wiki/Chapter-13)\
+[Chapter 14](https://github.com/mikehov/Dating-app/wiki/Chapter-14)\
+[Chapter 15](https://github.com/mikehov/Dating-app/wiki/Chapter-15)\
+[Chapter 18](https://github.com/mikehov/Dating-app/wiki/Chapter-18)
