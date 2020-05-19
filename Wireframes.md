@@ -10,6 +10,9 @@ _Mike Hovenier | Tech-4_
 * Wireframes states
 ![States](images/wireframes-states.png "States wireframes")
 
+* Wireframes digital version
+![States](images/wireframes.png "Wireframes digital")
+
 Because the quallity of the pictures are really bad, I will make them digital soon.
 So the exercise is more clear.
 

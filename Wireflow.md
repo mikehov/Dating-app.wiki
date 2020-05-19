@@ -6,8 +6,8 @@ _Mike Hovenier | Tech-4_
 * Wireflow
 ![Wireflow](images/wireflow.png "Wireflow dating-app")
 
-Because the quallity of the pictures are really bad, I will make them digital soon.
-So the exercise is more clear.
+* Wireflow digital version
+![Wireflow](images/wireflow-dig.png "Wireflow dating-app digital version")
 
 #### Source
 https://mikehov.github.io/Dating-app/

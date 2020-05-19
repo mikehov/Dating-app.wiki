@@ -6,7 +6,7 @@ Progressive Enhancement is if something goes wrong, there is a solution that wil
 
 All with all, Progressive Enhancements is a web method to make information still accesibale to everyone no matter what the condition of your browser or connection is. 
 
-## Chapter 13 and 14
+## Chapter 13
 If there were no web-browsers there would be no JavaScript. A computer uses internet to connect with a other computer. Through this network they can send bits to eachother, with other words, chunks of information. 
 
 HTTP (Hypertext Transfer Protocol). This is a protocol between the client and the server. So you want something and you get something back, whats why they call it a server. 
@@ -61,6 +61,8 @@ In the exercise you want to count every element-tag. The easiest way to that is 
   // → 2
 </script>
 ```
+
+## Chapter 14
 
 ## Sources
 

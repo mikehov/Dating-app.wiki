@@ -7,7 +7,7 @@ Situation | Motivation | Expected Outcome
 When | I want to | So I can
 
 The job story/feature I want to work on the coming weeks is the following:
-_When I'm chilling in my room listening to my music playlist, I want be notified that I have a match with someone or someone likes me, so I can see who it is and maybe get to know them._
+_When I'm chilling in my room listening to my music playlist, I want to be notified that I have a match, so I can see who it is and maybe get to know them._
 
 So its basically about the swiping function and the notification function. 
 There are alot of different kind of notifications dating-apps are using. 
