@@ -21,16 +21,19 @@ Must Should Could Would/Want
 * The dating-app can store the data in a database
 * A host to run the app
 * The dating-app runs with node.js
+
 **Should:**
 * The user can like, dislike and super-like the users. 
 * User being notified if he/she has a match.
-* If the user has a match they can see instantly there match. 
+* If the user has a match they can see instantly there match.
+
 **Could:**
 * The user being notified if they received a like.
 * The user being notified if they received a super-like.
 * The user can see more details by double tapping the photo.
 * The user can see multiple photo's of the person.
 * A admin panel that can delete users.
+
 **Would/Want:**
 * A really fancy animation if the user has a match.
 
