@@ -27,6 +27,7 @@
 
 [Linters and Extensions](https://github.com/mikehov/Dating-app/wiki/Linting-extensions)\
 
+
 ## Bootcamp
 
 ### Personal Summaries
