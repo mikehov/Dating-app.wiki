@@ -38,6 +38,7 @@ var single = 'single';
 
 So if you want to input a var, it needs to be with single quotes.
 
+
 The difference between Stylistic and Syntax codes are as following:
 
 - Syntax codes are errors that your code ain't right or ain't working. You forgot to close your function for example, you never used that variable.
@@ -47,7 +48,7 @@ By stylistic errors your code will probably still work but it can be really mess
 
 The advantage of using a linter for your project is that its more accessible and reusable for you and for others. If you are working as a team on a project, its important that everyone writes his code the same way. So the code stays consistent and clear. Linters can be frustrating sometimes, but it's a good way to work consistent for in the future.
 
-#### Extension to make the code easier to understand
+### Extension to make the code easier to understand
 **Prettier** by: Esben Petersen
 This one helps to keep your code organized, so the right spacings between elements or characters.
 
@@ -65,20 +66,20 @@ If you have multiple tabs of your Visual Studio Code open, it will give those pr
 Colorize will show the color through the text, so you can see what color the RGB is for example.
 This also works for if you are using a root with var. 
 
-#### Extensions to code easier
+### Extensions to code easier
 **Path Intellisense** by: Christian Kohler
 This extension helps by finishing your pathname and bringing suggestions. So you can easily find the right folder without making a lot of mistakes doing so.
 
 **Auto Rename Tag** by: Jun Han
 This extension will automatically adjust your closing or opening tag. So for example, if you have a section tag, but you want to change it to an article, it will change the other tag where its linked to automatically. 
 
-#### Color Theme
+### Color Theme
 Visual Studio Code provides different color themes that you can use. 
 By myself I'm using Monokai but I like to change up from time to time.  
 ![My color theme](images/colortheme-monokai.png "My color theme at this moment").
 _The blue border isn't from the theme, that's the peacock extension (see above)_ 
 
-#### Code editors
+### Code editors
 There are different variations of code editors. Most populair ones are:
 * Atom
 * Brackets
@@ -87,7 +88,7 @@ There are different variations of code editors. Most populair ones are:
 I'm using for my project Visual Studio Code cause it has on its own some good defaults. Also its easy to use and easily customizable if you need to. But Atom and Brackets are also fine to use by my opinion. 
 
 
-#### Sources
+### Sources
 
 Bellairs, R. (n.d.). What Is Lint Code? And Why Is Linting Important? Retrieved May 21, 2020, from https://www.perforce.com/blog/qac/what-lint-code-and-why-linting-important
 
@@ -101,7 +102,7 @@ A. (n.d.). airbnb/javascript. Retrieved May 21, 2020, from https://github.com/ai
 
 What is linting and how can it save you time? (n.d.). Retrieved May 21, 2020, from https://www.freecodecamp.org/news/what-is-linting-and-how-can-it-save-you-time/
 
-##### Sources extensions
+### Sources extensions
 
 Petersen, E. (n.d.). Prettier - Code formatter - Visual Studio Marketplace. Retrieved May 22, 2020, from https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode
 
