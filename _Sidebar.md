@@ -6,6 +6,10 @@
 
 #### Week 3
 
+#### Week 4
+[Research Looping](https://github.com/mikehov/Dating-app/wiki/Research-Looping)
+[Research Higher Order Functions](https://github.com/mikehov/Dating-app/wiki/Research-HOF)
+
 ## Back-end
 
 #### Week 1
