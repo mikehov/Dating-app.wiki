@@ -3,7 +3,10 @@
 ## Front-end
 [Research PE](https://github.com/mikehov/Dating-app/wiki/Progressive-Enhancement)\
 [Research Looping](https://github.com/mikehov/Dating-app/wiki/Research-Looping)\
-[Research HOF](https://github.com/mikehov/Dating-app/wiki/Research-HOF)
+[Research HOF](https://github.com/mikehov/Dating-app/wiki/Research-HOF)\
+[Research Hoisting](https://github.com/mikehov/Dating-app/wiki/Research-Hoisting)\
+[Research Closures](https://github.com/mikehov/Dating-app/wiki/Research-Closures)\
+[Research ProtoJS](https://github.com/mikehov/Dating-app/wiki/Research-ProtoJS)
 
 ## Back-end
 
