@@ -129,6 +129,21 @@ console.log(dogsOnly);
 
 * Reduceing: Map creates a new array by transforming every element in an array, individually. filter creates a new array by removing elements that don't belong. reduce, on the other hand, takes all of the elements in an array, and reduces them into a single value.
 
+```
+function reduceAnimals(input) {
+  let species = [];
+  input.map((i) => species.push(i.species));
+  return species;
+}
+
+let filterDogs = animals.filter(function (animal) {
+  return animal.species === 'dog';
+})
+
+console.log(reduceAnimals(animals));
+console.log(filterDogs);
+```
+
 ## Sources
 
 Array.prototype.reduce(). (2020, May 20). Retrieved May 27, 2020, from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/Reduce
