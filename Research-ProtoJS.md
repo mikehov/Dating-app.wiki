@@ -36,6 +36,9 @@ alert(studObj2.age); // 15
 ```
 Now because of `Student.prototype.age = 15;`, they both wil alert "15". If you will remove just `.prototype`, you answer will be undefined twice. 
 
+## How can I use Prototype in Javascript for my project?
+To structure my code more instead of repeating it. 
+
 #### Source
 
 Fun Fun Function. (2016, January 25). Prototypes in JavaScript - FunFunFunction #16 [Video file]. YouTube. Retrieved from https://www.youtube.com/watch?v=riDVvXZ_Kb4

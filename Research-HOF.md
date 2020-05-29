@@ -2,7 +2,7 @@
 _Mike Hovenier | Tech-4_
 
 ## Higher Order Functions
-Higher order functions are functions that operate on other functions by either taking them as arguments or returning them. The fact that JavaScript supports first-class functions makes it possible to create higher order functions. F unction can be assigned to variables or pass into other function, higher order functions. Functions are values. Higher order functions are good for multiple reasons. Composition for example by taking one function and put it in another function. So you can make one big function if you want to. 
+Higher order functions are functions that operate on other functions by either taking them as arguments or returning them. The fact that JavaScript supports first-class functions makes it possible to create higher order functions. Function can be assigned to variables or pass into other function, higher order functions. Functions are values. Higher order functions are good for multiple reasons. Composition for example by taking one function and put it in another function. So you can make one big function if you want to. 
 
 Simple function:
 ```
@@ -120,6 +120,9 @@ Object {
   pig: 2
 }
 ```
+
+## How can I use Higher or Function in my project?
+Higher order Functions are good to structure your code, so I can make something just one function with an few other functions in them. So for example the dislike and like functions and inside that dislike and like function I have them all separately. So I can adjust only the dislike function for example. 
 
 ## Sources
 A Guide To The Reduce Method In Javascript​. (2019, October 3). Retrieved May 26, 2020, from https://www.freecodecamp.org/news/reduce-f47a7da511a9/

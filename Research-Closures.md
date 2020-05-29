@@ -28,6 +28,8 @@ piano();
 ```
 Is piano not accessible because it's inside another function. But if you want to run `music();`, this will work and will run all the code. Closures can be really handy if you want code to be accessible in certaint situations but maybe not always. 
 
+## How can I use Closures for my project?
+The hold structure and make things only accessiable if I need to.
 
 #### Source
 

@@ -42,6 +42,8 @@ console.log(number);
 ```
 Now it won't work, cause number is locally. So the console.log has no access anymore. 
 
+## How can I use Scope for my project?
+Scope is something to keep in my mind, you want to keep your structure in the code and make information accessiable if you need to (so not always accesssiable). You can then keep the code short and using the same name over and over again if you want to. 
 
 #### Source
 
