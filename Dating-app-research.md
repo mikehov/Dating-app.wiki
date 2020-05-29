@@ -88,19 +88,14 @@ When I'm walking arround on the streets outside on a sunny day, I want to be abl
 #### Research Gestures of dating-apps
 All the apps have kind of the same gestures (gestures are invisible buttons like swipe or tap). Here are differences they use.
 
-|             | **Tinder**    | **Badoo**     | **Hot or not** | **Happn**    | **Pepper**   | **Lexa**    |
-| ------------|:-------------:|:-------------:|:--------------:|:------------:|:------------:|:-----------:|
-| Like        | SRight, Tap   | SRight, Tap   | SRight, Tap    | SRight, Tap  | SRight, Tap  | SRight, Tap |
-| Dislike     | SLeft, Tap    | SLeft, Tap    | SLeft, Tap     | SLeft, Tap   | Tap          | SLeft, Tap  |
-| Superlike   | SUp, Tap      | Tap           | Tap            | Tap          | -            | -           |
-| Undo        | Tap           | Tap           | Tap            | -            | -            | -           |
-| Match Pop   | Tap           | Tap           | Tap            | Tap          | Tap          | Tap         |
-| Bio Details | Tap           | SDown         | SDown          | SDown        | SDown        | Tap         |
-
-* SLeft = Swipe Right
-* SRight = Swipe Right
-* SUp = Swipe Up
-* SDown = Swipe Down
+|             | **Tinder**       | **Badoo**        | **Hot or not**   | **Happn**        | **Pepper**     | **Lexa**         |
+| ------------|:----------------:|:----------------:|:----------------:|:----------------:|:--------------:|:----------------:|
+| Like        | Swipe Right, Tap | Swipe Right, Tap | Swipe Right, Tap | Swipe Right, Tap | Tap            | Swipe Right, Tap |
+| Dislike     | Swipe Left, Tap  | Swipe Left, Tap  | Swipe Left, Tap  | Swipe Left, Tap  | -              | Swipe Left, Tap  |
+| Superlike   | Swipe Up, Tap    | Tap              | Tap              | Tap              | -              | -                |
+| Undo        | Tap              | Tap              | Tap              | -                | -              | -                |
+| Match Pop   | Tap              | Tap              | Tap              | Tap              | Tap            | Tap              |
+| Bio Details | Tap              | Swip Down        | Swip Down    | Swip Down            | Swip Down      | Tap              |
 
 
 #### Source
