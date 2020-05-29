@@ -95,7 +95,7 @@ All the apps have kind of the same gestures (gestures are invisible buttons like
 | Superlike   | Swipe Up, Tap    | Tap              | Tap              | Tap              | -              | -                |
 | Undo        | Tap              | Tap              | Tap              | -                | -              | -                |
 | Match Pop   | Tap              | Tap              | Tap              | Tap              | Tap            | Tap              |
-| Bio Details | Tap              | Swip Down        | Swip Down    | Swip Down            | Swip Down      | Tap              |
+| Bio Details | Tap              | Swipe Down       | Swipe Down       | Swipe Down       | Swipe Down     | Tap              |
 
 
 #### Source
