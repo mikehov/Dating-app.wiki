@@ -88,28 +88,29 @@ When I'm walking arround on the streets outside on a sunny day, I want to be abl
 #### Research Gestures of dating-apps
 All the apps have kind of the same gestures (gestures are invisible buttons like swipe or tap). Here are differences they use.
 
-|             | **Tinder**       | **Badoo**        | **Hot or not**   | **Happn**        | **Pepper**     | **Lexa**         |
-| ------------|:----------------:|:----------------:|:----------------:|:----------------:|:--------------:|:----------------:|
-| Like        | Swipe Right, Tap | Swipe Right, Tap | Swipe Right, Tap | Swipe Right, Tap | Tap            | Swipe Right, Tap |
-| Dislike     | Swipe Left, Tap  | Swipe Left, Tap  | Swipe Left, Tap  | Swipe Left, Tap  | -              | Swipe Left, Tap  |
-| Superlike   | Swipe Up, Tap    | Tap              | Tap              | Tap              | -              | -                |
-| Undo        | Tap              | Tap              | Tap              | -                | -              | -                |
-| Match Pop   | Tap              | Tap              | Tap              | Tap              | Tap            | Tap              |
-| Bio Details | Tap              | Swipe Down       | Swipe Down       | Swipe Down       | Swipe Down     | Tap              |
+|                    | **Tinder**       | **Badoo**        | **Hot or not**   | **Happn**        | **Pepper**     | **Lexa**         |
+| -------------------|:----------------:|:----------------:|:----------------:|:----------------:|:--------------:|:----------------:|
+| **Like**           | Swipe Right, Tap | Swipe Right, Tap | Swipe Right, Tap | Swipe Right, Tap | Tap            | Swipe Right, Tap |
+| **Dislike**        | Swipe Left, Tap  | Swipe Left, Tap  | Swipe Left, Tap  | Swipe Left, Tap  | -              | Swipe Left, Tap  |
+| **Superlike**      | Swipe Up, Tap    | Tap              | Tap              | Tap              | -              | -                |
+| **Undo**           | Tap              | Tap              | Tap              | -                | -              | -                |
+| **Match Pop-up**   | Tap              | Tap              | Tap              | Tap              | Tap            | Tap              |
+| **Bio Details**    | Tap              | Swipe Down       | Swipe Down       | Swipe Down       | Swipe Down     | Tap              |
 
 
 #### Source
-Tinder | Match. Chat. Date. (n.d.). Retrieved May 11, 2020, from https://tinder.com/?lang=nl
-
-Ontmoet Nieuwe Mensen op Badoo, Maak Vrienden, Chat en Flirt. (n.d.). Retrieved May 11, 2020, from https://badoo.com/nl/
-
-Hot or Not - Ontmoet nieuwe mensen. (n.d.). Retrieved May 11, 2020, from https://www.hotornot.nl/
-
-Vind de mensen terug die je tegenkomt. (n.d.). Retrieved May 11, 2020, from https://www.happn.com/nl/
 
 Datingsite Pepper: vind jouw liefde online met dé dating site! (n.d.). Retrieved May 11, 2020, from https://www.pepper.nl/
 
 Datingsite | Schrijf je gratis in en bekijk profielen van singles op Lexa. (n.d.). Retrieved May 11, 2020, from https://www.lexa.nl/
+
+Hot or Not - Ontmoet nieuwe mensen. (n.d.). Retrieved May 11, 2020, from https://www.hotornot.nl/
+
+Ontmoet Nieuwe Mensen op Badoo, Maak Vrienden, Chat en Flirt. (n.d.). Retrieved May 11, 2020, from https://badoo.com/nl/
+
+Tinder | Match. Chat. Date. (n.d.). Retrieved May 11, 2020, from https://tinder.com/?lang=nl
+
+Vind de mensen terug die je tegenkomt. (n.d.). Retrieved May 11, 2020, from https://www.happn.com/nl/
 
 
 
