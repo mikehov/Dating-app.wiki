@@ -34,6 +34,10 @@ Underneath is an small example of the code:
 ```
 So they all have a different value to send to the server. 
 
+This what browser will look like with or without JavaScript.
+* Wireframes states
+![States](images/wireframes-pe.png "States Progressive Enhancement")
+
 ## Sources
 Lessons in class.
 

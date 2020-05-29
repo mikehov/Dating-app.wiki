@@ -85,6 +85,24 @@ When I'm walking arround on the streets outside on a sunny day, I want to be abl
 ![lexa](images/lexa.png "Lexa mobile-screens")
 ![lexa](images/lexa-stijl.png "Lexa style guide")
 
+#### Research Gestures of dating-apps
+All the apps have kind of the same gestures (gestures are invisible buttons like swipe or tap). Here are differences they use.
+
+|             | **Tinder**    | **Badoo**     | **Hot or not** | **Happn**    | **Pepper**   | **Lexa**    |
+| ------------|:-------------:|:-------------:|:--------------:|:------------:|:------------:|:-----------:|
+| Like        | SRight, Tap   | SRight, Tap   | SRight, Tap    | SRight, Tap  | SRight, Tap  | SRight, Tap |
+| Dislike     | SLeft, Tap    | SLeft, Tap    | SLeft, Tap     | SLeft, Tap   | Tap          | SLeft, Tap  |
+| Superlike   | SUp, Tap      | Tap           | Tap            | Tap          | -            | -           |
+| Undo        | Tap           | Tap           | Tap            | -            | -            | -           |
+| Match Pop   | Tap           | Tap           | Tap            | Tap          | Tap          | Tap         |
+| Bio Details | Tap           | SDown         | SDown          | SDown        | SDown        | Tap         |
+
+* SLeft = Swipe Right
+* SRight = Swipe Right
+* SUp = Swipe Up
+* SDown = Swipe Down
+
+
 #### Source
 Tinder | Match. Chat. Date. (n.d.). Retrieved May 11, 2020, from https://tinder.com/?lang=nl
 

@@ -17,7 +17,7 @@ Because the quallity of the pictures are really bad, I will make them digital so
 So the exercise is more clear.
 
 #### Source
-https://mikehov.github.io/Dating-app/
+https://mikehov.github.io/Dating-app\
 https://mikehov.github.io/Dating-app/match.html
 
 
