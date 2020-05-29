@@ -124,13 +124,11 @@ while(i <= 5);
 ```
 This code will keep running till its equal or higher than five. 
 
-## Higher order function
-
 
 ## Sources
+JavaScript While, Do-While, For and For-In Loops - Tutorial Republic. (n.d.). Retrieved May 24, 2020, from https://www.tutorialrepublic.com/javascript-tutorial/javascript-loops.php
 
 Richards, A. (n.d.). The Difference Between For Loops and While Loops in JavaScript. Retrieved May 24, 2020, from https://levelup.gitconnected.com/the-difference-between-for-loops-and-while-loops-in-javascript-6029f45faeba
 
 The Coding Train. (n.d.). 4.1: while and for Loops - p5.js tutorial. Retrieved May 24, 2020, from https://www.youtube.com/watch?v=cnRD9o6odjk
 
-JavaScript While, Do-While, For and For-In Loops - Tutorial Republic. (n.d.). Retrieved May 24, 2020, from https://www.tutorialrepublic.com/javascript-tutorial/javascript-loops.php

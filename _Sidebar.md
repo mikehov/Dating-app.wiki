@@ -1,7 +1,8 @@
 # Block Tech
 
 ## Front-end
-[Research PE](https://github.com/mikehov/Dating-app/wiki/Progressive-Enhancement)\
+[Research PE](https://github.com/mikehov/Dating-app/wiki/Research-Scope)\
+[Research PE](https://github.com/mikehov/Dating-app/wiki/Research-PE)\
 [Research Looping](https://github.com/mikehov/Dating-app/wiki/Research-Looping)\
 [Research HOF](https://github.com/mikehov/Dating-app/wiki/Research-HOF)\
 [Research Hoisting](https://github.com/mikehov/Dating-app/wiki/Research-Hoisting)\
@@ -9,7 +10,7 @@
 [Research ProtoJS](https://github.com/mikehov/Dating-app/wiki/Research-ProtoJS)
 
 ## Back-end
-
+Coming soon...
 
 ## Project-tech
 [Job Story and MoSCoW](https://github.com/mikehov/Dating-app/wiki/Job-Story)\
