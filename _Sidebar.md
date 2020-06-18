@@ -20,3 +20,6 @@ Coming soon...
 [Wireframes](https://github.com/mikehov/Dating-app/wiki/Wireframes)\
 [Wireflow](https://github.com/mikehov/Dating-app/wiki/Wireflow)\
 [Linters and Extensions](https://github.com/mikehov/Dating-app/wiki/Linting-extensions)
+
+## Personal 
+[Javascript Learning](https://github.com/mikehov/Dating-app/wiki/Javascript-learning)
