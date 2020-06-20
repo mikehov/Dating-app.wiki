@@ -17,7 +17,7 @@ There is **var**, **let** and **const**.
 
 * **Var**: Can be used in your whole program, Globalscope. 
 * **Let**: Can only be used in the scope of where you declare that. 
-* **Let**: Can only be used in the scope of where you declare that, but you can't change it value. 
+* **Const**: Can only be used in the scope of where you declare that, but you can't change it's value. 
 
 **Example**:
 ```

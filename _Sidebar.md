@@ -1,13 +1,16 @@
 # Block Tech
 
 ## Front-end
-[Research Scope](https://github.com/mikehov/Dating-app/wiki/Research-Scope)\
-[Research PE](https://github.com/mikehov/Dating-app/wiki/Research-PE)\
-[Research Looping](https://github.com/mikehov/Dating-app/wiki/Research-Looping)\
 [Research HOF](https://github.com/mikehov/Dating-app/wiki/Research-HOF)\
-[Research Hoisting](https://github.com/mikehov/Dating-app/wiki/Research-Hoisting)\
-[Research Closures](https://github.com/mikehov/Dating-app/wiki/Research-Closures)\
+[Research Looping](https://github.com/mikehov/Dating-app/wiki/Research-Looping)\
+[Research PE](https://github.com/mikehov/Dating-app/wiki/Research-PE)\
 [Research ProtoJS](https://github.com/mikehov/Dating-app/wiki/Research-ProtoJS)
+
+### A1
+[Research Closures](https://github.com/mikehov/Dating-app/wiki/Research-Closures)\
+[Research Context](https://github.com/mikehov/Dating-app/wiki/Research-Context)\
+[Research Hoisting](https://github.com/mikehov/Dating-app/wiki/Research-Hoisting)\
+[Research Scope](https://github.com/mikehov/Dating-app/wiki/Research-Scope)
 
 ## Back-end
 Coming soon...
