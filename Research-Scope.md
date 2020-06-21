@@ -18,36 +18,31 @@ Also a important to know is there are three different types of variables:
 * let
 * const
 They almost doing everything the same, but not exactly.
-`var` is something you use if you want to make more accessible. It's something you type globally. `let` and  `const` work differently, they are not always accessible, so you use these more locally. The difference between `let` and `const`, you are not allowed to change the value of const but for let you are. So always use `const`, if you want to change the value use `let`, if you want to use it anywhere you want, you might want to be using `var`. 
+`var` is something you use if you want to make more accessible. It's something you type globally. `let` and  `const` work differently, they are not always accessible, they can only be used in the block code they are declared. The difference between `let` and `const`, you are not allowed to change the value of const but for let you are. So always use `const`, if you want to change the value use `let`, if you want to use it anywhere you want, you might want to be using `var`. 
 
 A few examples how _Global scope_ and _Local scopes_ work:
 ```
-var number = 10;
-
-function calc() {
-  return number;
+for(let x = 0; x < 5; x++) {
+  console.log(x); // 1, 2, 3, 4
+}
+```
+This will work, cause _let_ is being used in it's localscope. So the console will count to 4. But what if you do the following code.
+```
+for(let x = 0; x < 5; x++) {
 }
 
-console.log(calc());
+console.log(x); // ERROR
 ```
-The console with display 10, cause `var` is global and is outside the function. 
-But what if change it to the example underneath:
-```
-function calc() {
-  var number = 10;
-  return number;
-}
-
-console.log(number);
-```
-Now it won't work, cause number is locally. So the console.log has no access anymore. 
+This will not work, because the console isn't locally called where the `let` is. But if you use `var` instead off `let`, this will work. This is because a `var` is able to look into scopes. But the console log will not show the same result, the console log will only show 5, this is because it can't see its counting. 
 
 ## How can I use Scope for my project?
-Scope is something to keep in my mind, you want to keep your structure in the code and make information accessiable if you need to (so not always accesssiable). You can then keep the code short and using the same name over and over again if you want to. 
+Scope is something to keep in my mind, you want to keep your structure in the code and make information accessiable if you need to (so not always accesssiable). You can then keep the code short and using the same name over and over again if you want to. Try to use `const` if you can, `let` if you need to and `var` if you really need to.  
 
 #### Source
 
 Ahmed, H. (2019, July 8). Understanding Scope in JavaScript. Retrieved May 29, 2020, from https://scotch.io/tutorials/understanding-scope-in-javascript#toc-what-is-scope-
+
+freeCodeCamp.org. (2017a, February 9). Var vs Const vs Let (ES6) - Beau teaches JavaScript. Retrieved June 21, 2020, from https://www.youtube.com/watch?v=1mgLWu69ijU
 
 mmtuts. (2018a, May 23). 16: JavaScript Scopes | Local Scope and Global Scope in JavaScript | JavaScript Tutorial | mmtuts [Video file]. YouTube. Retrieved from https://www.youtube.com/watch?v=hTU1OSbnov8
 
