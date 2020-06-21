@@ -1,7 +1,7 @@
 ## Closures Research
 _Mike Hovenier | Tech-4_
 
-#### What are Closures
+## What are Closures
 Closure gives you access to an outer functions scope fom an inner function. A closure is a combination of functions bundeld together to its surrounding state. Closures get made all the time when you make a function in Javascript. 
 See it as a chest with boxes, in those boxes there are folders and all these folders have information. Function is being enclosed in another function. Closures isn't something, it's a type of thinking and giving your code a clearer structure for in the long run. 
 
@@ -43,7 +43,7 @@ My feature has a few functions:
 * Notification: 
   - You liked someone, someone likes you, its a match, after the click on a button it will send you to the notification page of that person. 
 
-#### Source
+## Source
 
 Closures. (2020, May 16). Retrieved May 28, 2020, from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
 

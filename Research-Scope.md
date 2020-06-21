@@ -1,7 +1,7 @@
 ## Scope Research
 _Mike Hovenier | Tech-4_
 
-#### What do they mean by Scope
+## What do they mean by Scope
 Scope is like a feature in Javascript. 
 Scope is what is accessible of the functions, objects, variables in specific parts of your code. So what is vissible for you variables and what not. You can see it as boxes, what box is in what box and when is it vissible. 
 
@@ -38,7 +38,7 @@ This will not work, because the console isn't locally called where the `let` is.
 ## How can I use Scope for my project?
 Scope is something to keep in my mind, you want to keep your structure in the code and make information accessiable if you need to (so not always accesssiable). You can then keep the code short and using the same name over and over again if you want to. Try to use `const` if you can, `let` if you need to and `var` if you really need to.  
 
-#### Source
+## Source
 
 Ahmed, H. (2019, July 8). Understanding Scope in JavaScript. Retrieved May 29, 2020, from https://scotch.io/tutorials/understanding-scope-in-javascript#toc-what-is-scope-
 

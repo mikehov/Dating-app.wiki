@@ -1,7 +1,7 @@
 ## Hoisting Research
 _Mike Hovenier | Tech-4_
 
-#### What is Hoisting
+## What is Hoisting
 In Javascript an variable can be declared after is has been used. So a variable can be used before it has been declared. But if it's not defined yet, it will not work. So basically your declareations will almost always be red first, but if your call isn't defined yet, it will not work. This method is called hoisting. 
 
 **Declareration:** let nameDeclareation;
@@ -36,7 +36,7 @@ For my project, I used hoisting to define a structure, put the declareations at 
 
 I really need to keep in mind if I want to use an anonymous function or an named function. Named functions are more global, but anonymous function creates more structure. So for my project I will try to be as structured as possible, but its oki for some elements to be global, so I can use them everywhere I want to. 
 
-#### Source
+## Source
 
 freeCodeCamp.org. (2017, February 16). Hoisting - Beau teaches JavaScript [Video file]. In YouTube. Retrieved from https://www.youtube.com/watch?v=C1PZh_ea-7I
 
