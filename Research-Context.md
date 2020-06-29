@@ -2,7 +2,7 @@
 _Mike Hovenier | Tech-4_
 
 ## What is This?
-`this` is the object that is executing the current function. If the function is a part of an object, you call this a method. `this` can be everything, but it depends on it's context. By default, `this` will just be `window` An example:
+The context of `this` is the value of the keyword which is a reference to that object that "owns" the currently executing code or the function where it's looked at. In other words, `this` can be anything but changes by the way it's being called. If the function is a part of an object, you call this a method. By default, `this` will just be `window`. An example to demonstrate this:
 
 ```
 let obj = {
@@ -14,17 +14,19 @@ let obj = {
 obj.nameFunction();
 ```
 
-Now `this` is a object, because it sits on nameFunction that is a object. So if you type `console.log(this === window)`, it will say false, cause it's the default anymore cause it changed. By how you run it, who runs it and how you call it, `this` will and can change. There are three different Javascript methods of changing context. 
+So in the example above, `this` is now equal to an object called `obj`. To test this type: `console.log(this === obj)`. The console will say: _true_. So if you change the console.log to `console.log(this === window)`, it will say: _false_. It means that the default of `this` changed because it's being called differently. `this` is getting called in this line: `obj.nameFunction();`, so it's getting called as an object. That means if you just call `this` like this: `console.log(this)`, it will say it's a window.
+
+There are three different JavaScript methods of changing context. 
 
 * Call
 * Apply
 * Bind
 
 ### Call
-With call you change the context of the call. So if you say `obj.nameFunction.call(window);` than `this` === now window again. But window is an argument but get's kind of ignored, so if you want to fill in the parameters window get's ignored.
+With call, you change the context of the call. So if you say `obj.nameFunction.call(window);` than `this` === now window again. But window is an argument but get's kind of ignored, so if you want to fill in the parameters window get's ignored.
 
 ### Apply
-Apply is almost the exact same as call, but it can only take two arguments, so window will be one argument now and the other argument. If you want to use multiple arguments, you can put them in to an array. 
+Apply is almost the same as call, but it can only take two arguments, so window will be one argument now and the other argument. If you want to use multiple arguments, you can put them into an array. 
 
 ### Bind
 Bind return a bound function, so what it does, it executes nameFunction but with the context off window.
@@ -43,8 +45,9 @@ boundNameFunction();
 ## How can I use Scope for my project?
 I don't really see that many use cases of using `this`, it can sometimes maybe be really useful but not for my project I suppose. 
 
-
 ## Sources
+Gupta, D. (2019, January 6). 302 Found. Retrieved June 29, 2020, from https://towardsdatascience.com/javascript-context-this-keyword-9a78a19d5786
+
 Programming with Mosh. (2018, May 15). JavaScript this Keyword [Video file]. In YouTube. Retrieved from https://www.youtube.com/watch?v=gvicrj31JOM
 
 this. (n.d.). Retrieved June 21, 2020, from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
