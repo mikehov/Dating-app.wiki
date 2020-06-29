@@ -16,13 +16,15 @@ obj.nameFunction();
 
 So in the example above, `this` is now equal to an object called `obj`. To test this type: 
 ```
-console.log(this === obj)
+console.log(this === obj) // true
 ```
-The console will say: **true**. So if you change the console.log to 
+The console will say: **true**. So if you change the console.log to:
 ```
-console.log(this === window)
+console.log(this === window) // false
 ```
-it will say: **false**. It means that the default of `this` changed because it's being called differently. `this` is getting called in this line: `obj.nameFunction();`, so it's getting called as an object. That means if you just call `this` like this: `console.log(this)`, it will say it's a window.
+it will say: **false**. 
+
+It means that the default of `this` changed because it's being called differently. `this` is getting called in this line: `obj.nameFunction();`, so it's getting called as an object. That means if you just call `this` like this: `console.log(this)`, it will say it's a window.
 
 There are three different JavaScript methods of changing context. 
 
@@ -54,7 +56,7 @@ let obj = {
 
 obj.nameFunction.apply(window, [x, y]);
 ```
-The array with `x` and `y` will be the second argument off the call. They will still both fill in `a` and `b`.
+The array with `x` and `y` will be the second argument of the call. They will still both fill in `a` and `b`.
 
 
 ### Bind

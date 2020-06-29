@@ -3,22 +3,22 @@ _Mike Hovenier | Tech-4_
 
 ## What do they mean by Scope
 Scope is like a feature in Javascript. 
-Scope is what is accessible of the functions, objects, variables in specific parts of your code. So what is vissible for you variables and what not. You can see it as boxes, what box is in what box and when is it vissible. 
+Scope is what is accessible of the functions, objects, variables in specific parts of your code. So what is visible for you variables and whatnot. You can see it as boxes, what box is in what box and when is it visible. 
 
-Scope is useful because you don't make everything accessible, this looks like a downside but it really isn't. You can use for example variable names multiple times instead of just once, so it really has it upsides. If you are scoping correctly, it will also improve you structure of your code what makes it more accessible, reusable and readable for you and for other people. It can also help to prevent bugs. 
+Scope is useful because you don't make everything accessible, this looks like a downside but it really isn't. You can use for example variable names multiple times instead of just once, so it really has its upsides. If you are scoping correctly, it will also improve you structure of your code what makes it more accessible, reusable, and readable for you and for other people. It can also help to prevent bugs. 
 
 There are two different type of scope:
 * Global scopes
 * Local scopes
 
-All the functions inside the other functions are _Local scopes_. All the function that are getting owned by another function is the _Global scope_. See it as a street with houses with people that are living in those houses. Your document is the street, the _Global scope_ are all the houses (functions for example) and the _Local scope_ are the people that are living inside those houses. Global scoped information is accessible anywhere in the document, local scoped information isn't.
+All the functions inside the other functions are _Local scopes_. All the function that is getting owned by another function is the _Global scope_. See it as a street with houses with people that are living in those houses. Your document is the street, the _Global scope_ are all the houses (functions for example) and the _Local scope_ are the people that are living inside those houses. Global scoped information is accessible anywhere in the document, local scoped information isn't.
 
-Also a important to know is there are three different types of variables:
+Also an important to know is there are three different types of variables:
 * var
 * let
 * const
 They almost doing everything the same, but not exactly.
-`var` is something you use if you want to make more accessible. It's something you type globally. `let` and  `const` work differently, they are not always accessible, they can only be used in the block code they are declared. The difference between `let` and `const`, you are not allowed to change the value of const but for let you are. So always use `const`, if you want to change the value use `let`, if you want to use it anywhere you want, you might want to be using `var`. 
+`var` is something you use if you want to make it more accessible. It's something you type globally. `let` and  `const` work differently, they are not always accessible, they can only be used in the block code they are declared. The difference between `let` and `const`, you are not allowed to change the value of const but for let you are. So always use `const`, if you want to change the value use `let`, if you want to use it anywhere you want, you might want to be using `var`. 
 
 A few examples how _Global scope_ and _Local scopes_ work:
 ```
