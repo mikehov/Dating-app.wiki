@@ -14,22 +14,43 @@ let obj = {
 obj.nameFunction();
 ```
 
-So in the example above, `this` is now equal to an object called `obj`. To test this type: `console.log(this === obj)`. The console will say: _true_. So if you change the console.log to `console.log(this === window)`, it will say: _false_. It means that the default of `this` changed because it's being called differently. `this` is getting called in this line: `obj.nameFunction();`, so it's getting called as an object. That means if you just call `this` like this: `console.log(this)`, it will say it's a window.
+So in the example above, `this` is now equal to an object called `obj`. To test this type: `console.log(this === obj)`. The console will say: **true**. So if you change the console.log to `console.log(this === window)`, it will say: **false**. It means that the default of `this` changed because it's being called differently. `this` is getting called in this line: `obj.nameFunction();`, so it's getting called as an object. That means if you just call `this` like this: `console.log(this)`, it will say it's a window.
 
 There are three different JavaScript methods of changing context. 
 
-* Call
-* Apply
-* Bind
+* **Call**
+* **Apply**
+* **Bind**
 
 ### Call
-With call, you change the context of the call. So if you say `obj.nameFunction.call(window);` than `this` === now window again. But window is an argument but get's kind of ignored, so if you want to fill in the parameters window get's ignored.
+With call, you change the context of the call. So if you say `obj.nameFunction.call(window);` than `this` is now equal to window again. With call you can put as many arguments if you want. Call looks like this:
+```
+let obj = {
+  nameFunction: function(a, b) {
+     console.log(this === window); // object
+  }
+};
+
+obj.nameFunction.call(window, x, y);
+```
+The `window` argument will be ignored, so that makes `x` and `y` the first and the second argument in away. So that means the `window` won't fill the argument `a` or `b`, `x` and `y` will do it instead.
 
 ### Apply
-Apply is almost the same as call, but it can only take two arguments, so window will be one argument now and the other argument. If you want to use multiple arguments, you can put them into an array. 
+Apply is almost the same as call, but it can only take two arguments, so window will be one argument and one the other. If you want to use multiple arguments, you can put them into an array. So something like this:
+```
+let obj = {
+  nameFunction: function(x, y) {
+     console.log(this === window); // object
+  }
+};
+
+obj.nameFunction.apply(window, [x, y]);
+```
+The array with `x` and `y` will be the second argument off the call. They will still both fill in `a` and `b`.
+
 
 ### Bind
-Bind return a bound function, so what it does, it executes nameFunction but with the context off window.
+Bind return a bound function, so what it does, it executes nameFunction but with the context of window.
 ```
 let obj = {
   nameFunction: function() {
